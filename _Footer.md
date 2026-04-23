@@ -1,4 +1,4 @@
-![|75](https://github.com/mgea/CRIAv/blob/main/logo_criav75.png)
+![|75](https://github.com/mgea/ideapolis/blob/main/img/ICFE_new%20logo100.png)
 
 **Inteligencia Colectiva y Formación en las Empresas** 
 
