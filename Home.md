@@ -2,12 +2,13 @@
 # Inteligencia Colectiva y Formación en las Empresas
 ### Edición 2026
 [<- Volver Ideapolis](https://github.com/mgea/ideapolis/)
+
+[guía docente](https://masteres.ugr.es/sites/master/default/public/guias-firmadas/2024/M93-56-1-24.pdf)
+
 <br>
 
 ###  Contenidos
- [guía docente](https://masteres.ugr.es/sites/master/default/public/guias-firmadas/2024/M93-56-1-24.pdf)
-
-
+ 
 
 1 Identidad digital y comunidades online. 
  * Evolución de la Web 2.0 y características de la cultura participativa. 
