@@ -10,24 +10,18 @@
 ###  Contenidos
  
 
-1 Identidad digital y comunidades online. 
+1 **Ecosistema de aprendizaje digital**. Identidad y Comunidades online
  * Evolución de la Web 2.0 y características de la cultura participativa. 
  * Los espacios virtuales y comunidades de Prácticas. 
+ 
+2 M**etodologías creativas**. Design Thinking 
 
-2 Creación individual, creación colectiva. 
-  * Herramientas de comunicación social.
+3 **Creación colectiva**. Diseño de comunidades 
 
-3 Modelos de aprendizaje.
-  * Técnicas de análisis dinamización.
-  * Análisis sobre redes sociales.
-  * La Web 2.0 aplicada al conocimiento y difusión de las empresas.
+4 **Modelos de aprendizaje en Social Media**. Producción y difusión  del conocimiento
+  
+5 **Presentación resultados**. Conclusiones y retos de sostenibilidad. 
 
-4 Difusión del conocimiento.
-  * Recursos educativos en abierto.
-
-5 Nuevos entornos de aprendizaje. PLE
-  * Movilidad y realidad aumentada.
-  * Aprendizaje en contexto y navegación social.
 
 
 <br> 
