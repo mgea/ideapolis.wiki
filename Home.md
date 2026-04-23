@@ -1,8 +1,8 @@
 
 # Inteligencia Colectiva y Formación en las Empresas
 ### Edición 2026
-<br>
 [<- Volver Ideapolis](https://github.com/mgea/ideapolis/)
+<br>
 
 ###  Contenidos
  [guía docente](https://masteres.ugr.es/sites/master/default/public/guias-firmadas/2024/M93-56-1-24.pdf)
