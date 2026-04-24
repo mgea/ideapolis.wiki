@@ -1,5 +1,9 @@
 
 
+## Sistemas educativos
+
+* Flipped Classroom -  [NMC Horizon Report, 2017](http://educalab.es/documents/10180/38496/Resumen_Informe_Horizon_2017/44457ade-3316-418e-9ff9-fd5e86fc6707) 
+
 ## Comunidades de aprendizaje 
 
 * Wikipedia, 2001 - https://es.wikipedia.org/wiki [historia](https://es.wikipedia.org/wiki/Historia_de_Wikipedia)
