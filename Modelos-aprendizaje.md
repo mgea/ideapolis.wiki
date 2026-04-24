@@ -1,5 +1,18 @@
 
 
+## Comunidades de aprendizaje 
+
+* Wikipedia, 2001 - https://es.wikipedia.org/wiki [historia](https://es.wikipedia.org/wiki/Historia_de_Wikipedia)
+
+## Basados en IA
+
+<img src="https://aprendizajeconia.com/wp-content/uploads/2023/10/Logo-color-768x264.png" height="150">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBeuxMvH8Te2Vp4Y-ZsdFqNBudZYh20h_k-Q&s" height="150">
+
+
+* **Aprendizaje con IA** https://aprendizajeconia.com/
+
+* **Little Language Lessons** (Google Lab, 2025), IA generativa para aprender idiomas https://labs.google/lll/en
 
 
 
