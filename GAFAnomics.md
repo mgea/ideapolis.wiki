@@ -19,7 +19,7 @@ Ref:
 Ref: GAFAnomics: A new economy wrapping the planet (FABERNOVEL INNOVATE, 2016), Medium.  https://medium.com/inside-gafanomics/gafanomics-a-new-economy-wrapping-the-planet-part-1-31be978c00f2
 
 
-Es un modelo de plataforma. 
+Es un modelo de [capitalismo de plataforma]
 
 
 ## Plataforma digital 
@@ -39,5 +39,6 @@ GA
 
 
 Ref: 
-* Capitalismo de plataformas (2017), [Nick Srnicek](https://es.wikipedia.org/wiki/Nick_Srnicek) 
+* Capitalismo de plataformas (2017), [Nick Srnicek](https://es.wikipedia.org/wiki/Nick_Srnicek)  [ref](https://mudancatecnologicaedinamicacapitalista.wordpress.com/wp-content/uploads/2019/02/platform-capitalism.pdf) 
+
 
