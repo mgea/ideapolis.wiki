@@ -81,6 +81,44 @@ Casos:
 * KickStarter - https://www.kickstarter.com/projects/
 
 
+* **Software de código abierto** (open source software, 1998)  
+* **Wikipedia** (Jimmy Wales, 2001)
+  * enciclopedia universal 
+  * de contenido abierto 
+  * editable por cualquiera
+* **Creative Commons** (Lawrence Lessig, 2001)
+
+* **Github** (2008, propiedad de Microsoft desde 2018) 
+  * Repositorios para almacenar open source software (y contenidos Creative Commons) 
+
+
+
+[Salto del software a otros ámbitos] ---->
+
+* **Wikinomía** (Don Tapscott, 2006) 
+  * El término se asocia a la la nueva economía de las multitudes inteligentes (proceso de economía de colaboración masiva) 
+  * El auge de la **economía colaborativa**: blablacar, airbnb, wallapop -> prosumidores
+
+
+
+* **Comunidades de aprendizaje**
+
+  * Open Educational Resources (OER, David Wiley 1998)
+  * Open CourseWare (MIT, 1999)
+  * Connectivism and Connective Knowledge (CCK, Sthephen Downes, 2008 ))
+  * Coursera, EdX (2011)
+
+  
+
+  * Características de este contenido de aprendizaje (OER, David Wiley 1998)
+    * **Retain** – the right to make, own, and control copies of the content (e.g., download, own, store, and manage)
+    * **Reuse** – the right to use the content in a wide range of ways (e.g., in a class, in a study group, on a website, in a video)
+    * **Revise** – the right to adapt, adjust, modify, or alter the content itself (e.g., translate the content into another language)
+    * **Remix** – the right to combine the original or revised content with other open content to create something new (e.g., incorporate the content into a mashup)
+    * **Redistribute** – the right to share copies of the original content, your revisions, or your remixes with others (e.g., give a copy of the content to a friend)
+
+
+
 
 ## Otras visiones: Cultura abierta
 
