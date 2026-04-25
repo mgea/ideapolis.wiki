@@ -1,13 +1,32 @@
-El concepto de **intercreatividad** es un concepto clave desarrollado en la teoría por [[Tim Berners-Lee]] (1996) y parte fundamental de la Web. La intercreatividad propicia los mecanismos necesarios para que toda la comunidad pueda aportar su conocimiento al producto. “Deberíamos ser capaces de encontrar cualquier tipo de documento en la Web, sino también de crear cualquier clase de documento fácilmente. Deberíamos no sólo poder interactuar con otras personas, sino crear con otras personas. La intercreatividad es el proceso de hacer cosas o resolver problemas juntos”. (Cobo, PlanetaWeb 2.0)
-
-## Definición
-
 Origen del término es de Jeff Howe en "The rise of Crowsourcing", Wired, 2006
 
-* "El Crowdsourcing es el acto de aceptar un trabajo tradicionalmente realizado por un agente designado (por lo general un empleado) y subcontratarlo a un grupo de personas indefinido y generalmente grande en una convocatoria abierta, por lo general a través de Internet" (Jeff Howe, 2006)
+* "El Crowdsourcing es el acto de aceptar un trabajo tradicionalmente realizado por un agente (un empleado) y subcontratarlo a un grupo de personas indefinido y generalmente grande (la "multitud") en una convocatoria abierta, por lo general a través de Internet" (Jeff Howe, 2006)
+
+Los pilares fundamentales son: 
+  > * La **Tarea**: Un objetivo claro y definido que debe ser cumplido.
+  > * La **Multitud** (The Crowd): Un conjunto masivo y heterogéneo de individuos dispuestos a participar voluntariamente.
+  > * La **Plataforma**: Un espacio digital (web o app) que sirve de puente para organizar la colaboración y recibir los resultados.
+
+
+
+
+
+
+
+El concepto de **intercreatividad** es un concepto clave desarrollado en la teoría por [[Tim Berners-Lee]] (1996) y parte fundamental de la Web. La intercreatividad propicia los mecanismos necesarios para que toda la comunidad pueda aportar su conocimiento al producto. “Deberíamos ser capaces de encontrar cualquier tipo de documento en la Web, sino también de crear cualquier clase de documento fácilmente. Deberíamos no sólo poder interactuar con otras personas, sino crear con otras personas. 
+> _La intercreatividad es el proceso de hacer cosas o resolver problemas juntos_ (Cobo, PlanetaWeb 2.0)
+
+
+
+
+
 * “Crowdsourcing is a story of cooperation, aggregation, teamwork, consensus, and creativity" (Brabham, 2013)
 * “Any crowdsourcing application is only as vibrant as its online community" (Brabham, 2013)
 * Crowdsourcing Journalism: “My readers know more than I do, and that’s a good thing” (Dan Gillmor, 2004)
+
+
+
+
 
 ### Crowdsourcing creativo
 
@@ -20,6 +39,11 @@ Estos modelos de colaboración masiva pueden tener muchas formas de producirse, 
 
 * Financiación colectiva (**Crowdfunding**): Invertir con pequeñas cantidades de dinero para lanzar un producto o idea, y se ofrece alguna recompensa a cambio. Este tipo de colaboración permite sacar adelante muchos proyectos creativos que de otra forma difícilmente podrían sacar adelante. Existen varias plataformas que ayudan para lograr esta finalidad como *Goteo* (https://www.goteo.org/), Verkami (https://www.verkami.com/) o KickStarter (https://www.kickstarter.com/)
 
+
+
+* Crowdwisdom (Sabiduría): Recopilar conocimientos de muchas personas para generar información valiosa (ej. Wikipedia).
+
+* Crowdvoting (Votación): Utilizar el juicio de la multitud para filtrar o calificar contenido (ej. las reseñas de Amazon o los votos en Reddit).
 
 
 ## Casos de Crowdsourcing creativos 
