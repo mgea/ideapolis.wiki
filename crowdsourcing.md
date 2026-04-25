@@ -64,6 +64,15 @@ https://www.youtube.com/user/lifeinaday
 
 
 
+**Por qué es interesante?**
+
+- **Generación de ideas**. Puede originar un mayor variedad de ideas y encontrar resultados inesperados.
+- **Actitud abierta** Favorecer la colaboración de las personas, descubrir talentos 
+- **Incentivar** Invertir en iniciativas de modo que te sientas parte de la misma pudiendo obtener alguna recompensa  
+
+
+
+
 ## Crowdfunding
 
 **Crowdfunding** (micro-mecenazgo) es una “Cooperación colectiva, llevada a cabo por personas que realizan una red para conseguir dinero u otros recursos, se suele utilizar Internet para financiar esfuerzos e iniciativas de otras personas u organizaciones”. Fuente: [Wikipedia](https://es.wikipedia.org/wiki/Micromecenazgo)
