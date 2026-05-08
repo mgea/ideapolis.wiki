@@ -9,6 +9,10 @@
 * LÈVY, P. (2004) Inteligencia Colectiva. Por una antropología del Ciberespacio. Organización Panamericana de la Salud [enlace](https://ciudadanosconstituyentes.wordpress.com/wp-content/uploads/2016/05/lc3a9vy-pierre-inteligencia-colectiva-por-una-antropologc3ada-del-ciberespacio-2004.pdf) 
 * SEGARAN, T. (2008). Inteligencia Colectiva: Desarrollo de aplicaciones Web 2.0. Anaya Multimedia – O’Reilly.
 * WINDLEY, P. (2005). Digital Identity. O’Reilly Tapscott, D., A.D. Williams (2006). Wikinomics. How Mass Collaboration Changes Everything. New York: Penguin
+* Preece, J. (2000). Online Communities: Designing Usability, Supporting Sociability. John Wiley & Sons, Inc.
+* Charlene Li, Josh Bernoff, (2009) El mundo Groundswell: Cómo aprovechar los movimientos sociales espontáneos de la red, Empresa Activa. Forrester Group.
+
+
 
 ## Recursos
 
