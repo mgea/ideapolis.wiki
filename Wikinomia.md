@@ -31,6 +31,10 @@ Casos:
 
 
 
+![alt](https://github.com/mgea/ideapolis/blob/main/img/wikinomics_casos.png)
+
+
+
 ref
 
 * Tapscott, D., y Williams, A. D. (2007). Wikinomics: La nueva economía de la colaboración masiva. Paidós
