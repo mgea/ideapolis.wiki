@@ -21,7 +21,7 @@
    * Creación colectiva: [[crowdsourcing]]
  
 
-   * Aprendizaje 
+   * [[Comunidades de Aprendizaje]] 
 
 2 **Metodologías creativas**. Design Thinking 
 
