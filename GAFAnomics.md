@@ -35,6 +35,7 @@ Ref:
 * https://medium.com/inside-gafanomics
 * The Internet Economy (Chris Dixon, 2016) https://medium.com/@cdixon/the-internet-economy-fc43f3eff58a
 * GAFAnomics: A new economy wrapping the planet (FABERNOVEL INNOVATE, 2016), Medium.  https://medium.com/inside-gafanomics/gafanomics-a-new-economy-wrapping-the-planet-part-1-31be978c00f2
+* INSIDE GAFANOMICS (FABERNOVEL INNOVATE, 2016) - https://medium.com/inside-gafanomics
 
 
 
