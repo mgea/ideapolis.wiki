@@ -2,7 +2,7 @@ Comunidades de aprendizaje
 
 
 
-Open Educational Resources (OER, David Wiley 1998)
+[Open Educational Resources](https://oercommons.org/) (OER, David Wiley 1998)
 
 Open CourseWare (MIT, 1999)
 
