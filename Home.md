@@ -24,7 +24,7 @@
  
    * [[Comunidades de Aprendizaje]] 
 
-2 **Metodologías creativas**. Design Thinking 
+2 **Metodologías creativas**. [[Design Thinking]] 
 
 3 **Creación colectiva**. Diseño de comunidades 
 
