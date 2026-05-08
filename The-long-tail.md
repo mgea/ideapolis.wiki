@@ -25,5 +25,5 @@ Este fenómeno ocurre gracias a tres fuerzas que democratizan el mercado:
 
 Ref: 
 
-* C. Anderson: The Long Tail. Wired: http://www.wired.com/wired/archive/12.10/tail.html, http://marketing.blogs.ie.edu/archives/2007/02/the_long_tail.php
+* C. Anderson (2004): The Long Tail. Wired: http://www.wired.com/wired/archive/12.10/tail.html, http://marketing.blogs.ie.edu/archives/2007/02/the_long_tail.php
 
