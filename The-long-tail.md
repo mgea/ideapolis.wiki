@@ -2,8 +2,12 @@
 
 
 
-![alt](https://jbmoreno.es/wp-content/uploads/long-tail.png)
-![alt](https://m.media-amazon.com/images/I/616ozlZp4tL._AC_UF1000,1000_QL80_.jpg)
+
+
+<img src="https://jbmoreno.es/wp-content/uploads/long-tail.png" widht="300px">
+
+
+<img src="https://m.media-amazon.com/images/I/616ozlZp4tL._AC_UF1000,1000_QL80_.jpg" widht="200px">
 
 
 Ref: 
