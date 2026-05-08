@@ -16,8 +16,6 @@ Los Pilares de la GAFAnomics:
 
 * Estructuras de **Costes Marginales Cero**. Una vez que Google ha desarrollado su algoritmo, que lo usen 10 personas o 10 millones tiene casi el mismo coste. Esto les permite escalar a una velocidad que una fábrica de coches (que debe pagar materiales por cada unidad) nunca podría alcanzar.
 
-----
-
 La GAFAnomics ha transformado la comunidad en una ventaja competitiva. Ya no eres un "comprador", eres un "miembro" de un ecosistema:
 
 * Inversión de la Pirámide: En la economía vieja, la empresa dictaba el producto. En la GAFAnomics, las comunidades (como los desarrolladores de la App Store de Apple o los vendedores de Amazon) son los que crean el valor para la plataforma.
@@ -30,39 +28,38 @@ La GAFAnomics ha transformado la comunidad en una ventaja competitiva. Ya no ere
 ![alt](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*bUnzLePRb7E25uoUEMYQgA.png)
 
 
-El modelo plataforma. Los servicios y negocios se reorganizan en torno a los grandes dominadores del mercado online: GAFA (GAFAnomics) y de conectividad (Cisco, operadoras de telecomunicación)
-
-Es un modelo de [capitalismo de plataforma] una etapa del desarrollo económico actual donde el modelo de negocio principal ya no es la fabricación de productos, sino la creación de infraestructuras digitales que permiten que dos o más grupos (oferta y demanda) interactúen.
-
-Este concepto fue popularizado por Nick Srnicek en su libro homónimo, y explica por qué empresas como Google, Uber, Airbnb o Amazon dominan el mercado mundial.
-
 
 Ref: 
 * https://medium.com/inside-gafanomics
 * The Internet Economy (Chris Dixon, 2016) https://medium.com/@cdixon/the-internet-economy-fc43f3eff58a
 * GAFAnomics: A new economy wrapping the planet (FABERNOVEL INNOVATE, 2016), Medium.  https://medium.com/inside-gafanomics/gafanomics-a-new-economy-wrapping-the-planet-part-1-31be978c00f2
-* Srnicek, Nick (2016). Platform Capitalism. Cambridge, UK: Polity Press.
 
 
 
 
-## Plataforma digital 
+
+## Capitalismo de Plataforma 
 
 
-Una plataforma digital es una infraestructura basada en software que permite interacciones, transacciones o coordinación entre varios grupos de usuarios (por ejemplo, proveedores y consumidores, productores y usuarios, desarrolladores y clientes [ref](https://es.wikipedia.org/wiki/Plataforma_digital)
+Un **modelo de plataforma** (digital) es una infraestructura basada en software que permite interacciones, transacciones o coordinación entre varios grupos de usuarios (por ejemplo, proveedores y consumidores, productores y usuarios, desarrolladores y clientes [ref](https://es.wikipedia.org/wiki/Plataforma_digital)
 
 ![Platform](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Digital_adoption_platform_components.png/500px-Digital_adoption_platform_components.png)
 
+En el modelo plataforma, los servicios y negocios se reorganizan en torno a los grandes dominadores del mercado online: GAFA (GAFAnomics) y de conectividad (Cisco, operadoras de telecomunicación)
 
-* Son creadoras de contenidos y servicios
+Este es un modelo de **[capitalismo de plataforma](https://catedra.javierbalcaza.com.ar/descargas/textos/Capitalismo%20de%20Plataforma-Nick%20Srnicek.pdf)**  una etapa del desarrollo económico actual donde el modelo de negocio principal ya no es la fabricación de productos, sino la creación de infraestructuras digitales que permiten que dos o más grupos (oferta y demanda) interactúen.
 
+Este concepto fue popularizado por Nick Srnicek en su libro homónimo, y explica por qué empresas como Google, Uber, Airbnb o Amazon dominan el mercado mundial.
 
-GA 
+* El Negocio:  **Los Datos** En el capitalismo tradicional (industrial), el valor estaba en las máquinas y las materias primas. En el capitalismo de plataforma, el valor está en la capacidad de extraer, analizar y utilizar datos. La plataforma no "produce" nada en el sentido físico; extrae valor de las interacciones de otros.
 
+* Efectos de Red (Network Effects) Cuanta más gente usa una plataforma, más valiosa es para el siguiente usuario. Esto tiende naturalmente al monopolio. Si todos están en WhatsApp, es difícil que te mudes a otra app, aunque sea mejor.
+
+* Creación Colectiva "Extractiva": Las plataformas se benefician del contenido que creamos gratis (videos en YouTube, reseñas en Amazon). Ellos poseen la infraestructura y nosotros el trabajo creativo. 
 
 
 
 Ref: 
-* Capitalismo de plataformas (2017), [Nick Srnicek](https://es.wikipedia.org/wiki/Nick_Srnicek)  [ref](https://mudancatecnologicaedinamicacapitalista.wordpress.com/wp-content/uploads/2019/02/platform-capitalism.pdf) 
+* Capitalismo de plataformas (2017), [Nick Srnicek](https://es.wikipedia.org/wiki/Nick_Srnicek) https://traficantes.net/libros/capitalismo-de-plataformas  [ref](https://mudancatecnologicaedinamicacapitalista.wordpress.com/wp-content/uploads/2019/02/platform-capitalism.pdf) 
 
 
