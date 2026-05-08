@@ -14,6 +14,15 @@
  * Evolución de la Web 2.0 y características de la cultura participativa. 
  * Los espacios virtuales y comunidades de Prácticas. 
  
+ * Comunidades online
+   * Economía colaborativa
+     * [[Wikinomia]]
+     * [[Gafanomics]] 
+   * Creación colectiva: [[crowdsourcing]]
+ 
+
+   * Aprendizaje 
+
 2 **Metodologías creativas**. Design Thinking 
 
 3 **Creación colectiva**. Diseño de comunidades 
