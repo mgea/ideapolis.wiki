@@ -16,6 +16,7 @@
  
  * Comunidades online
    * Economía colaborativa
+     * Fundamentos: [[The long tail]]
      * [[Wikinomia]]
      * [[Gafanomics]] 
    * Creación colectiva: [[crowdsourcing]]
