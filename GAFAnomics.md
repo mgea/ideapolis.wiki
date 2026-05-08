@@ -2,6 +2,8 @@
 
 **GAFAnomics**:
 
+<img src="https://www.publico.es/files/main_image_horizontal_desktop/uploads/2024/11/19/673cd813bcbb2.png" width="200px"> 
+
 GAFAnomics es un término acuñado por la consultora francesa Fabernovel para describir el nuevo modelo económico y las reglas de mercado impuestas por los gigantes tecnológicos: Google, Apple, Facebook (ahora Meta) y Amazon [FABERNOVEL, 2016](https://medium.com/inside-gafanomics/gafanomics-a-new-economy-wrapping-the-planet-part-1-31be978c00f2) 
 
 Para entender por qué han dominan el mercado, debemos analizar las cuatro estrategias clave que rompen con la economía tradicional.  
