@@ -12,7 +12,7 @@ Según **J. Preece** (2000), una comunidad online se define por la intersección
 * Sistemas informáticos: La infraestructura tecnológica que soporta la interacción.
 
 
-Li y Bernoff (2008) proponen la metodología POST, que es muy similar al enfoque de Jenny Preece:
+Li y Bernoff (2008) proponen la **metodología POST**, que es muy similar al enfoque de Jenny Preece:
 * P (People - Personas): No empieces por la tecnología. Entiende qué hacen tus usuarios online (¿son creadores, críticos, o solo espectadores?).
 
 * O (Objectives - Objetivos): ¿Qué quieres lograr? (¿Escuchar a la comunidad? ¿Hablar con ella? ¿Apoyarla?).
