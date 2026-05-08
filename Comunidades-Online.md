@@ -28,6 +28,8 @@ Manuel Castells, sociólogo en el estudio de la era digital, define la **Socieda
 Ref: 
 * Preece, J. (2000). Online Communities: Designing Usability, Supporting Sociability. John Wiley & Sons, Inc.
 * Charlene Li, Josh Bernoff, (2009) El mundo Groundswell: Cómo aprovechar los movimientos sociales espontáneos de la red, Empresa Activa. Forrester Group.
+* Castells, M. (2000). La era de la información: Economía, sociedad y cultura. Vol. 1: La sociedad red. Alianza Editorial.
+* Toffler, A. (1980). La tercera ola. Plaza & Janés.
 
 
 
@@ -45,9 +47,7 @@ La relevancia de las comunidades Online se puede analizar desde estos puntos de 
 
 > Ejemplo: La Comunidad de Salesforce (Trailblazers) Salesforce (un software de gestión empresarial muy complejo) es el ejemplo perfecto de cómo el trabajo y el aprendizaje se fusionan en una comunidad. Aprendizaje Continuo: Un administrador de Salesforce en una empresa pequeña en España puede tener una duda técnica. En lugar de hacer un curso de 6 meses, lanza la pregunta en la comunidad. En minutos, un experto en México le responde con un video tutorial. Aprendizaje instantáneo aplicado al flujo de trabajo.
 
-###  Creación Colectiva
 
-Muchas de las actualizaciones del software nacen en el foro de "IdeaExchange", donde los usuarios proponen mejoras y las votan. Los trabajadores/usuarios diseñan la herramienta con la que van a trabajar.
 
 ## Tipos de comunidades 
 
@@ -63,14 +63,3 @@ Muchas de las actualizaciones del software nacen en el foro de "IdeaExchange", d
 
 
 
-## Estrategia (POST)
-
-POST, que es muy similar al enfoque de Jenny Preece:
-
-P (People - Personas): No empieces por la tecnología. Entiende qué hacen tus usuarios online (¿son creadores, críticos, o solo espectadores?).
-
-O (Objectives - Objetivos): ¿Qué quieres lograr? (¿Escuchar a la comunidad? ¿Hablar con ella? ¿Apoyarla?).
-
-S (Strategy - Estrategia): ¿Cómo cambiará la relación con tus clientes? (¿Serán co-creadores?).
-
-T (Technology - Tecnología): Solo al final, eliges la herramienta (¿Elgg, Discord, un Blog?).
