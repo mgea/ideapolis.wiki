@@ -25,6 +25,15 @@ Las primeras experiencias participativas en la red proceden del campo artístico
 
 * itch.io (https://itch.io/) es una comunidad de creación y compartir juegos 
 
+### RRSS y hashtag
+
+* 2015 [#tevi](https://www.codigonuevo.com/entretenimiento/tevi-querria-haberte-dicho-atrevido-hacerlo-IOCN124158)
+
+* 2016 [#MannequinChallenge](https://web.archive.org/web/20161227200223/http://verne.elpais.com/verne/2016/11/18/articulo/1479466174_498582.html)
+
+* 2017 [#metoo](https://es.wikipedia.org/wiki/Me_Too_(movimiento))
+
+
 ### Wikipedia
 
 La Wikipedia es una enciclopedia digital, libre y políglota, gestionada por la Fundación Wikimedia. 
