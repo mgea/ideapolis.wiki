@@ -35,10 +35,10 @@ Ref:
 
 La relevancia de las comunidades Online se puede analizar desde estos puntos de vista:
 
-* El Aprendizaje Continuo (Lifelong Learning).  En una comunidad online, el aprendizaje es social y asíncrono.
+* El Aprendizaje Continuo (**Lifelong Learning**).  En una comunidad online, el aprendizaje es social y asíncrono.
 > La velocidad de la innovación supera la capacidad de actualización de los libros de texto o currículos formales. Las comunidades actúan como curadoras de contenido en tiempo real. Un miembro no solo aprende del "experto", sino de la resolución de problemas de sus pares (aprendizaje horizontal).
 
-> Conectivismo. El conocimiento reside en la red de conexiones que formamos. La comunidad es el nodo que nos permite acceder a ese conocimiento cuando lo necesitamos (Just-in-time learning).
+> **Conectivismo**. El conocimiento reside en la red de conexiones que formamos. La comunidad es el nodo que nos permite acceder a ese conocimiento cuando lo necesitamos (Just-in-time learning).
 
 
 * **El Trabajo en la Era de la Colaboración**. El trabajo moderno ya no es una serie de tareas aisladas, sino la resolución de problemas complejos que requieren múltiples perspectivas. Permiten la Creación Colectiva, donde el resultado final es mayor que la suma de las partes. Además, fomentan la visibilidad del talento: en una comunidad, tu reputación se basa en lo que aportas, no en tu cargo, lo que democratiza las oportunidades laborales.
