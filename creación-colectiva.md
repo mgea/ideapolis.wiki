@@ -9,3 +9,4 @@ Es un tipo de [[crowdsourcing]]:
 * El concepto de **intercreatividad** es un concepto clave desarrollado en la teoría por [[Tim Berners-Lee]] (1996) y parte fundamental de la Web. La intercreatividad propicia los mecanismos necesarios para que toda la comunidad pueda aportar su conocimiento al producto. 
 
 * Deberíamos no sólo poder interactuar con otras personas, sino crear con otras personas. "La intercreatividad es el proceso de hacer cosas o resolver problemas juntos”. (Cobo, PlanetaWeb 2.0)
+
