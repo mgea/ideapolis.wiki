@@ -14,7 +14,7 @@
  * Evolución de la Web 2.0 y características de la cultura participativa. 
  * Los espacios virtuales y comunidades de Prácticas. 
  
- * Comunidades online
+ * [[Comunidades Online]]
    * Economía colaborativa
      * Fundamentos: [[The long tail]] (2004)
      * [[Wikinomia]] (2006) 
