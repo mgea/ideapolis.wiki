@@ -126,38 +126,6 @@ Casos:
 
 
 
-[Salto del software a otros ámbitos] ---->
-
-* **Wikinomía** (Don Tapscott, 2006) 
-  * El término se asocia a la la nueva economía de las multitudes inteligentes (proceso de economía de colaboración masiva) 
-  * El auge de la **economía colaborativa**: blablacar, airbnb, wallapop -> prosumidores
-
-
-
-* **Comunidades de aprendizaje**
-
-  * Open Educational Resources (OER, David Wiley 1998)
-  * Open CourseWare (MIT, 1999)
-  * Connectivism and Connective Knowledge (CCK, Sthephen Downes, 2008 ))
-  * Coursera, EdX (2011)
-
-  
-
-  * Características de este contenido de aprendizaje (OER, David Wiley 1998)
-    * **Retain** – the right to make, own, and control copies of the content (e.g., download, own, store, and manage)
-    * **Reuse** – the right to use the content in a wide range of ways (e.g., in a class, in a study group, on a website, in a video)
-    * **Revise** – the right to adapt, adjust, modify, or alter the content itself (e.g., translate the content into another language)
-    * **Remix** – the right to combine the original or revised content with other open content to create something new (e.g., incorporate the content into a mashup)
-    * **Redistribute** – the right to share copies of the original content, your revisions, or your remixes with others (e.g., give a copy of the content to a friend)
-
-
-
-
-## Otras visiones: Cultura abierta
-
-* Cultura libre, Richard Stallman [Manifiesto GNU](https://mgea.github.io/PeriodismoMultimedia/content/citas/cita_Stallman.html) 
-* [Open Culture](https://www.openculture.com/) 
-
 
 
 
@@ -186,24 +154,26 @@ y recursos audiovisuales de código abierto, UOC papers n.º 7, 2008, ISSN 1885-
 Tipos de crowdsourcing
 Estos modelos de colaboración masiva pueden tener muchas formas de producirse, pero podemos destacar por su relevancia para fomentar la creatividad las siguientes estrategias:
 
-Co-creación(Crowdcreation): Consiste en potenciar la creación colectiva en la comunidad. Un ejemplo de ello es el modelo de pioneros por pares formado por voluntarios que autogestionan la comunidad, de carácter altruista y con productos que benefician a todos (de código/conocimiento abierto). Este puede ser el caso de la Wikipedia. A menudo se usa crowdsourcing como sinónimo de co-creación.
+* Co-creación(**Crowdcreation**): Consiste en potenciar la creación colectiva en la comunidad. Un ejemplo de ello es el modelo de pioneros por pares formado por voluntarios que autogestionan la comunidad, de carácter altruista y con productos que benefician a todos (de código/conocimiento abierto). Este puede ser el caso de la Wikipedia. A menudo se usa crowdsourcing como sinónimo de co-creación.
 
-Financiación colectiva (Crowdfunding): Invertir con pequeñas cantidades de dinero para lanzar un producto o idea, y se ofrece alguna recompensa a cambio. Este tipo de colaboración permite sacar adelante muchos proyectos creativos que de otra forma difícilmente podrían sacar adelante. Existen varias plataformas que ayudan para lograr esta finalidad como Goteo (https://www.goteo.org/), Verkami (https://www.verkami.com/) o KickStarter (https://www.kickstarter.com/)
+* Financiación colectiva (**Crowdfunding**): Invertir con pequeñas cantidades de dinero para lanzar un producto o idea, y se ofrece alguna recompensa a cambio. Este tipo de colaboración permite sacar adelante muchos proyectos creativos que de otra forma difícilmente podrían sacar adelante. Existen varias plataformas que ayudan para lograr esta finalidad como Goteo (https://www.goteo.org/), Verkami (https://www.verkami.com/) o KickStarter (https://www.kickstarter.com/)
 
 
-Crowdfunding
-Crowdfunding (micro-mecenazgo) es una “Cooperación colectiva, llevada a cabo por personas que realizan una red para conseguir dinero u otros recursos, se suele utilizar Internet para financiar esfuerzos e iniciativas de otras personas u organizaciones”. Fuente: [Wikipedia](https://es.wikipedia.org/wiki/Micromecenazgo)
+
+El Crowdfunding (micro-mecenazgo) es una “Cooperación colectiva, llevada a cabo por personas que realizan una red para conseguir dinero u otros recursos, se suele utilizar Internet para financiar esfuerzos e iniciativas de otras personas u organizaciones”. Fuente: [Wikipedia](https://es.wikipedia.org/wiki/Micromecenazgo)
 
 Formas:
 
-INVERSION - (Equity crowdfunding) Los inversores invierten grandes cantidades (rondando los 1.000€) y para tener participaciones del mismo (en base a futuros beneficios)
-RECOMPENSA - (Rewards-based crowdfunding ) Los inversores invierten cantidades relativamente pequeñas (1-50€) y reciben un producto o servicio (que puede ser personalizado)
-PRESTAMOS - (Debt crowdfunding) Los inversores prestan cantidades (rondando los 1.000€) y reciben intereses por el préstamo.
-DONATIVOS - (Donation-based crowdfunding) Las personas donan al proyecto sin ningún tipo de recompensa. Se usa para proyecto sin fines de lucro, ONGs.
+* INVERSION - (Equity crowdfunding) Los inversores invierten grandes cantidades (rondando los 1.000€) y para tener participaciones del mismo (en base a futuros beneficios)
+* RECOMPENSA - (Rewards-based crowdfunding ) Los inversores invierten cantidades relativamente pequeñas (1-50€) y reciben un producto o servicio (que puede ser personalizado)
+* PRESTAMOS - (Debt crowdfunding) Los inversores prestan cantidades (rondando los 1.000€) y reciben intereses por el préstamo.
+* DONATIVOS - (Donation-based crowdfunding) Las personas donan al proyecto sin ningún tipo de recompensa. Se usa para proyecto sin fines de lucro, ONGs.
+
 Casos:
 
-Goteo - https://www.goteo.org/
-KickStarter - https://www.kickstarter.com/projects/
+* Goteo - https://www.goteo.org/
+* KickStarter - https://www.kickstarter.com/projects/
+
 Otras visiones: Cultura abierta
 Cultura libre, Richard Stallman [Manifiesto GNU](https://mgea.github.io/PeriodismoMultimedia/content/citas/cita_Stallman.html)
 [Open Culture](https://www.openculture.com/)
