@@ -12,7 +12,7 @@ Según J. Preece (2000), una comunidad online se define por la intersección de 
 * Sistemas informáticos: La infraestructura tecnológica que soporta la interacción.
 
 
-Li y Bernoff proponen la metodología POST, que es muy similar al enfoque de Jenny Preece:
+Li y Bernoff (2008) proponen la metodología POST, que es muy similar al enfoque de Jenny Preece:
 * P (People - Personas): No empieces por la tecnología. Entiende qué hacen tus usuarios online (¿son creadores, críticos, o solo espectadores?).
 
 * O (Objectives - Objetivos): ¿Qué quieres lograr? (¿Escuchar a la comunidad? ¿Hablar con ella? ¿Apoyarla?).
@@ -20,6 +20,14 @@ Li y Bernoff proponen la metodología POST, que es muy similar al enfoque de Jen
 * S (Strategy - Estrategia): ¿Cómo cambiará la relación con tus clientes? (¿Serán co-creadores?).
 
 * T (Technology - Tecnología): Solo al final, eliges la herramienta (¿Elgg, Discord, un Blog?).
+
+
+Manuel Castells, sociólogo en el estudio de la era digital, define la **Sociedad Red** como _la estructura social propia de nuestro tiempo, caracterizada por una organización basada en redes de información potenciadas por las tecnologías de comunicación digital_. Para Castells, no es simplemente que usemos internet, sino que la lógica de la red ha penetrado todas las esferas de la vida: la economía, la cultura, la política y la identidad.
+
+
+Ref: 
+* Preece, J. (2000). Online Communities: Designing Usability, Supporting Sociability. John Wiley & Sons, Inc.
+* Charlene Li, Josh Bernoff, (2009) El mundo Groundswell: Cómo aprovechar los movimientos sociales espontáneos de la red, Empresa Activa. Forrester Group.
 
 
 
