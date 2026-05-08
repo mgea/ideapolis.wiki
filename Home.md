@@ -18,10 +18,10 @@
    * Economía colaborativa
      * Fundamentos: [[The long tail]] (2004)
      * [[Wikinomia]] (2006) 
+     * [[Mundo Groundswell] (2006
      * [[Gafanomics]] (2016)
    * Creación colectiva: [[crowdsourcing]]
  
-
    * [[Comunidades de Aprendizaje]] 
 
 2 **Metodologías creativas**. Design Thinking 
