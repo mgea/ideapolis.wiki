@@ -16,7 +16,8 @@ Este fenómeno ocurre gracias a tres fuerzas que democratizan el mercado:
 * Conexión entre oferta y demanda: Los buscadores, las recomendaciones de IA y las reseñas ayudan al usuario a encontrar "su" nicho entre millones de opciones.
 
 
-<img src="https://jbmoreno.es/wp-content/uploads/long-tail.png" width="300px">
+<img src="https://jbmoreno.es/wp-content/uploads/long-tail.png" width="500px">
+
 
 
 <img src="https://m.media-amazon.com/images/I/616ozlZp4tL._AC_UF1000,1000_QL80_.jpg" width="200px">
