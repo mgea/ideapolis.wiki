@@ -1,7 +1,29 @@
 
+## Definición 
+
+Según J. Preece (2000), una comunidad online se define por la intersección de cuatro elementos clave:
+
+* Personas: Los miembros que interactúan.
+
+* Propósito común: El interés, necesidad o servicio que los une.
+
+* Políticas: Normas, protocolos y reglas que guían el comportamiento.
+
+* Sistemas informáticos: La infraestructura tecnológica que soporta la interacción.
+
+
+Li y Bernoff proponen la metodología POST, que es muy similar al enfoque de Jenny Preece:
+* P (People - Personas): No empieces por la tecnología. Entiende qué hacen tus usuarios online (¿son creadores, críticos, o solo espectadores?).
+
+* O (Objectives - Objetivos): ¿Qué quieres lograr? (¿Escuchar a la comunidad? ¿Hablar con ella? ¿Apoyarla?).
+
+* S (Strategy - Estrategia): ¿Cómo cambiará la relación con tus clientes? (¿Serán co-creadores?).
+
+* T (Technology - Tecnología): Solo al final, eliges la herramienta (¿Elgg, Discord, un Blog?).
 
 
 
+## Características 
 
 La relevancia de las comunidades Online se puede analizar desde estos puntos de vista:
 
@@ -21,14 +43,26 @@ Muchas de las actualizaciones del software nacen en el foro de "IdeaExchange", d
 
 ## Tipos de comunidades 
 
-### Comunidades de Interés. 
+*  Comunidades de Interés. Comunidades con un propósito común:
+  * Activista: cambio climático, retos, derechos humanos…
+  * Branding: en torno a una marca o producto, Fandom… 
 
-Comunidades con un propósito común:
-Activista: cambio climático, retos, derechos humanos…
-Branding: en torno a una marca o producto, Fandom… 
+*  Geográficas. Comunidad organizada por un vínculo de cercanía espacial que genera sentido de identidad
 
-### Geográficas. Comunidad organizada por un vínculo de cercanía espacial que genera sentido de identidad
+*  Comunidades de práctica (CoP). Relacionadas con una profesión o conocimiento común. Creación de buenas prácticas en torno a un determinado conocimiento. 
 
-### Comunidades de práctica (CoP). Relacionadas con una profesión o conocimiento común. Creación de buenas prácticas en torno a un determinado conocimiento. 
+* Aprendizaje. Comunidad de compartir conocimiento y aprendizaje de una determinada materia (curricular o sobre hobbies)
 
-### Aprendizaje. Comunidad de compartir conocimiento y aprendizaje de una determinada materia (curricular o sobre hobbies)
+
+
+## Estrategia (POST)
+
+POST, que es muy similar al enfoque de Jenny Preece:
+
+P (People - Personas): No empieces por la tecnología. Entiende qué hacen tus usuarios online (¿son creadores, críticos, o solo espectadores?).
+
+O (Objectives - Objetivos): ¿Qué quieres lograr? (¿Escuchar a la comunidad? ¿Hablar con ella? ¿Apoyarla?).
+
+S (Strategy - Estrategia): ¿Cómo cambiará la relación con tus clientes? (¿Serán co-creadores?).
+
+T (Technology - Tecnología): Solo al final, eliges la herramienta (¿Elgg, Discord, un Blog?).
