@@ -1,7 +1,7 @@
 
 ## Definición 
 
-Según J. Preece (2000), una comunidad online se define por la intersección de cuatro elementos clave:
+Según **J. Preece** (2000), una comunidad online se define por la intersección de cuatro elementos clave:
 
 * Personas: Los miembros que interactúan.
 
