@@ -18,14 +18,20 @@ Estos modelos de colaboración masiva pueden tener muchas formas de producirse, 
 ### Crowdsourcing creativo: Intercreatividad
 
 El concepto de **intercreatividad** es un concepto clave desarrollado en la teoría por [[Tim Berners-Lee]] (1996) y parte fundamental de la Web. La intercreatividad propicia los mecanismos necesarios para que toda la comunidad pueda aportar su conocimiento al producto. “Deberíamos ser capaces de encontrar cualquier tipo de documento en la Web, sino también de crear cualquier clase de documento fácilmente. Deberíamos no sólo poder interactuar con otras personas, sino crear con otras personas. 
-> _La intercreatividad es el proceso de hacer cosas o resolver problemas juntos_ (Cobo, PlanetaWeb 2.0)
 
+* Deberíamos no sólo poder interactuar con otras personas, sino crear con otras personas. "_La intercreatividad es el proceso de hacer cosas o resolver problemas juntos_" (Cobo, PlanetaWeb 2.0)
 
-* “Crowdsourcing is a story of cooperation, aggregation, teamwork, consensus, and creativity" (Brabham, 2013)
-* “Any crowdsourcing application is only as vibrant as its online community" (Brabham, 2013)
+* La **creación colectiva** es *el contenido más revolucionario de la cultura digital, aquello que mejor facilita su distinción de la cultura tradicional es la posibilidad de construir una cultura realmente colectiva* (Casacuberta, 2003) 
+
+* “Crowdsourcing is a story of cooperation, aggregation, teamwork, consensus, and creativity". “Any crowdsourcing application is only as vibrant as its online community" (Brabham, 2013)
 * Crowdsourcing Journalism: “My readers know more than I do, and that’s a good thing” (Dan Gillmor, 2004)
 
 * También llamado: Co-creación(**Crowdcreation**): Consiste en potenciar la creación colectiva en la comunidad. Un ejemplo de ello es el modelo de *pioneros por pares* formado por voluntarios que autogestionan la comunidad, de carácter altruista y con productos que benefician a todos (de código/conocimiento abierto). Este puede ser el caso de la Wikipedia. A menudo se usa crowdsourcing como sinónimo de co-creación.
+
+* Relacionado con concepto del **Prosumidor** (Alvin Toffler) que es la fusión de "Productor" y "Consumidor". En la creación colectiva, el usuario no solo consume contenido, sino que lo genera, lo edita y lo mejora.
+
+
+Casos: [[creación colectiva]] 
 
 
 ### Crowdfunding
@@ -33,6 +39,8 @@ El concepto de **intercreatividad** es un concepto clave desarrollado en la teor
 **Crowdfunding** (micro-mecenazgo) es una “Cooperación colectiva, llevada a cabo por personas que realizan una red para conseguir dinero u otros recursos, se suele utilizar Internet para financiar esfuerzos e iniciativas de otras personas u organizaciones”. Fuente: [Wikipedia](https://es.wikipedia.org/wiki/Micromecenazgo)
 
 Este tipo de colaboración permite sacar adelante muchos proyectos creativos que de otra forma difícilmente podrían sacar adelante. Existen varias plataformas que ayudan para lograr esta finalidad como *Goteo* (https://www.goteo.org/), Verkami (https://www.verkami.com/) o KickStarter (https://www.kickstarter.com/)
+
+**Incentivar** a invertir en iniciativas de modo que te sientas parte de la misma pudiendo obtener alguna recompensa  
 
 Formas:
 
@@ -57,73 +65,20 @@ Crowdwisdom (Sabiduría) es una forma de comunidad que recopilar conocimientos d
 
 ### Crowdvoting
 
-* Crowdvoting (Votación): Utilizar el juicio de la multitud para filtrar o calificar contenido (ej. las reseñas de Amazon o los votos en Reddit).
+Crowdvoting es un sistema de **Votación Colectiva**. Utilizar el juicio de la multitud para filtrar o calificar contenido. 
 
-
-## Casos de Crowdsourcing creativos 
-
-### Arte y crowdsourcing: net.art
-
-Las primeras experiencias participativas en la red proceden del campo artístico:  El movimiento **net.art** (en los años 90) como una unión de artistas libres a través de las nuevas redes 
-
-* Vuk Cosic http://www.ljudmila.org/~vuk/   
-* [Natalie Bookchin](http://www.calarts.edu/~bookchin) http://easylife.org/netart/ 
-* **Internet Surfing Club** https://sites.rhizome.org/surfclubs/
-
-
-### Branding Crowdsourcing: JonhyCashProject
-
-Uso de estrategias colaborativas para potenciar la marca y sentido de pertenencia de la comunidad.
-
-![JonhyCashProject|150](https://www.rockandrollarmy.com/magazine/wp-content/uploads/2010/04/johnny_cash_project.jpg)
-
-The JohnnyCashProject, Chris Milk 2012
-
-* http://www.thejohnnycashproject.com/
-
-* https://vimeo.com/15416762
-
-### Crowdsourcing Participativo: Life in a Day
-
-El Crowdsourcing permite la creatividad donde el producto final es la suma de todas las participaciones. Tu identidad es importante en el producto final.
-
-![liad|200](https://i.ytimg.com/vi/vcsSc2iksC0/maxresdefault.jpg)
-
-**Life in a Day** (Kevin Macdonald, Ridley Scott, 2011). El proyecto consistía en un documental que se puede visionar en Youtube (de modo gratuito) donde se recogía la vida en un día de multitud de personas anónimas de lo que pasó un 24 de julio de 2010. Para crear el documental de apenas 90 minutos se recibieron más de 4.500 horas de grabación de más de 80.000 contribuciones de 192 países. 
-
-Según comenta su director, "fue totalmente sorprendente la generosidad de la gente mostrándonos estas historias que estaban tan dentro de sus corazones". Fue presentado con éxito en el festival de Sundance, y su originalidad y frescura ha provocado que esta experiencia se repitiera en innumerables diferentes ocasiones. 
-
-En el portal de lifeinaday de Youtube se encuentra una secuela del año 2020 por la pandemia. 
-
-https://www.youtube.com/user/lifeinaday
-
-* Life in a day 2010 - https://www.youtube.com/watch?v=JaFVr_cJJIY
-* Life in a day 2020 - https://www.youtube.com/watch?v=XKitnf6CNLo
-
+Casos:
+* Votación de concursos como Eurovisión 
+* Sistemas de valoración de películas  [IMDb](https://www.imdb.com/)
+* [Reddit](https://www.reddit.com/) un es plataforma de foros y marcadores sociales donde los usuarios comparten contenido, debaten y votan temas en comunidades específicas llamadas subreddits. Se organiza por intereses (no por conexiones personales), y el contenido popular sube de relevancia gracias a los votos (upvotes) de la comunidad, convirtiéndola en una fuente de noticias, memes y consejos
+* Clasificaciones de productos como vinos [Vivino](https://www.vivino.com/es) 
+* Guías como _Le Guide du Routard_ [Trotamundos](https://www.routard.com/) es una prestigiosa colección francesa de guías de viaje, enfocada en viajeros independientes, mochileros y turismo auténtico. Fundada en 1973 por Philippe Gloaguen, destaca por ofrecer información rigurosa, actualizada y recomendaciones sinceras sobre alojamiento, restaurantes y lugares de interés,
 
 
 **Por qué es interesante?**
 
 - **Generación de ideas**. Puede originar un mayor variedad de ideas y encontrar resultados inesperados.
 - **Actitud abierta** Favorecer la colaboración de las personas, descubrir talentos 
-- **Incentivar** Invertir en iniciativas de modo que te sientas parte de la misma pudiendo obtener alguna recompensa  
-
-
-
-* **Software de código abierto** (open source software, 1998)  
-* **Wikipedia** (Jimmy Wales, 2001)
-  * enciclopedia universal 
-  * de contenido abierto 
-  * editable por cualquiera
-* **Creative Commons** (Lawrence Lessig, 2001)
-
-* **Github** (2008, propiedad de Microsoft desde 2018) 
-  * Repositorios para almacenar open source software (y contenidos Creative Commons) 
-
-
-
-
-
 
 
 ## Bibliografía
