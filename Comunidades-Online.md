@@ -66,16 +66,42 @@ La relevancia de las comunidades Online se puede analizar desde estos puntos de 
 
 ## Tipos de comunidades 
 
-* Comunidades de Interés. Comunidades con un propósito común:
+### Comunidades de Interés
+
+Comunidades con un propósito común:
    * Activista: cambio climático, retos, derechos humanos…
    * Branding: en torno a una marca o producto, Fandom… 
 
-* Geográficas. Comunidad organizada por un vínculo de cercanía espacial que genera sentido de identidad
+Casos: 
+  * Activistas:    
+     https://www.playingforchange.com/es 
 
-* Comunidades de práctica (CoP). Relacionadas con una profesión o conocimiento común. Creación de buenas prácticas en torno a un determinado conocimiento. 
+     https://www.innocentive.com/  
 
-* Aprendizaje. Comunidad de compartir conocimiento y aprendizaje de una determinada materia (curricular o sobre hobbies)
+     https://www.change.org/
+
+  * Branding:    https://ideas.lego.com/                        
+  * Fandom:      https://es.fandom.com/wiki/Wikia
+
+### Comunidades Geográficas
+
+Comunidad organizada por un vínculo de cercanía espacial que genera sentido de identidad
+
+ https://www.humansofnewyork.com/ 
 
 
+### Comunidades de práctica (CoP)
+
+ Relacionadas con una profesión o conocimiento común. Creación de buenas prácticas en torno a un determinado conocimiento. 
+
+* Laboratorios ciudadanos https://labingranada.org/ 
+* Tecnología https://stackoverflow.com/ 
+
+### Comunidades de Aprendizaje 
+
+Comunidad de compartir conocimiento y aprendizaje de una determinada materia (curricular o sobre hobbies)
+
+* Oficios https://clubdetejido.com/club-de-tejido-online/
+* Club de lectura https://lectura.club/
 
 
