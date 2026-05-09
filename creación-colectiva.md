@@ -83,6 +83,7 @@ Características:
 
 ### Ciencia Ciudadana 
 
+La ciencia ciudadana se puede definir como un conjunto de metodologías de investigación en las que toda persona interesada puede participar activamente en una o varias de las etapas del ciclo investigador, de acuerdo con sus capacidades siempre dinámicas: aportando y/o analizando datos, interpretando resultados, identificando preguntas de investigación o planteando hipótesis. 
 
 Personas comunes colaboran en investigaciones científicas.
 - Clasificación de imágenes astronómicas
@@ -93,6 +94,8 @@ Personas comunes colaboran en investigaciones científicas.
 
 Casos: 
 * [Zooniverse](https://www.zooniverse.org/) posee proyectos como ** Galaxy Zoo** (Zooniverse) donde los ciudadanos clasifican galaxias por su forma (espirales, elípticas, irregulares).
+
+* [Ibercivis](https://ibercivis.es/) 
 
 ### Fandom 
 
