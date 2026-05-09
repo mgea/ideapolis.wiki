@@ -2,6 +2,8 @@ Origen del término es de Jeff Howe en "The rise of Crowsourcing", Wired, 2006
 
 * "El Crowdsourcing es el acto de aceptar un trabajo tradicionalmente realizado por un agente (un empleado) y subcontratarlo a un grupo de personas indefinido y generalmente grande (la "multitud") en una convocatoria abierta, por lo general a través de Internet" (Jeff Howe, 2006)
 
+El crowdsourcing es una **aplicación práctica de organización de la Comunidad Online** para desarrollar su propósito:
+
 Los pilares fundamentales son: 
   > * La **Tarea**: Un objetivo claro y definido que debe ser cumplido.
   > * La **Multitud** (The Crowd): Un conjunto masivo y heterogéneo de individuos dispuestos a participar voluntariamente.
@@ -9,39 +11,51 @@ Los pilares fundamentales son:
 
 
 
+## Tipos de crowdsourcing 
 
+Estos modelos de colaboración masiva pueden tener muchas formas de producirse, pero podemos destacar por su relevancia para fomentar la creatividad las siguientes estrategias:
 
-
+### Crowdsourcing creativo: Intercreatividad
 
 El concepto de **intercreatividad** es un concepto clave desarrollado en la teoría por [[Tim Berners-Lee]] (1996) y parte fundamental de la Web. La intercreatividad propicia los mecanismos necesarios para que toda la comunidad pueda aportar su conocimiento al producto. “Deberíamos ser capaces de encontrar cualquier tipo de documento en la Web, sino también de crear cualquier clase de documento fácilmente. Deberíamos no sólo poder interactuar con otras personas, sino crear con otras personas. 
 > _La intercreatividad es el proceso de hacer cosas o resolver problemas juntos_ (Cobo, PlanetaWeb 2.0)
-
-
-
 
 
 * “Crowdsourcing is a story of cooperation, aggregation, teamwork, consensus, and creativity" (Brabham, 2013)
 * “Any crowdsourcing application is only as vibrant as its online community" (Brabham, 2013)
 * Crowdsourcing Journalism: “My readers know more than I do, and that’s a good thing” (Dan Gillmor, 2004)
 
+* También llamado: Co-creación(**Crowdcreation**): Consiste en potenciar la creación colectiva en la comunidad. Un ejemplo de ello es el modelo de *pioneros por pares* formado por voluntarios que autogestionan la comunidad, de carácter altruista y con productos que benefician a todos (de código/conocimiento abierto). Este puede ser el caso de la Wikipedia. A menudo se usa crowdsourcing como sinónimo de co-creación.
+
+
+### Crowdfunding
+
+**Crowdfunding** (micro-mecenazgo) es una “Cooperación colectiva, llevada a cabo por personas que realizan una red para conseguir dinero u otros recursos, se suele utilizar Internet para financiar esfuerzos e iniciativas de otras personas u organizaciones”. Fuente: [Wikipedia](https://es.wikipedia.org/wiki/Micromecenazgo)
+
+Este tipo de colaboración permite sacar adelante muchos proyectos creativos que de otra forma difícilmente podrían sacar adelante. Existen varias plataformas que ayudan para lograr esta finalidad como *Goteo* (https://www.goteo.org/), Verkami (https://www.verkami.com/) o KickStarter (https://www.kickstarter.com/)
+
+Formas:
+
+* INVERSION - (Equity crowdfunding) Los inversores invierten grandes cantidades (rondando los 1.000€) y para tener participaciones del mismo (en base a futuros beneficios)
+* RECOMPENSA - (Rewards-based crowdfunding ) Los inversores invierten cantidades relativamente pequeñas (1-50€) y reciben un producto o servicio (que puede ser personalizado)
+* PRESTAMOS - (Debt crowdfunding) Los inversores prestan cantidades (rondando los 1.000€) y reciben intereses por el préstamo.
+* DONATIVOS - (Donation-based crowdfunding) Las personas donan al proyecto sin ningún tipo de recompensa. Se usa para proyecto sin fines de lucro, ONGs.
+
+Casos: 
+
+* Goteo - https://www.goteo.org
+* KickStarter - https://www.kickstarter.com/projects/
 
 
 
 
-### Crowdsourcing creativo
+### Crowdwisdom 
 
-
-## Tipos de crowdsourcing 
-
-Estos modelos de colaboración masiva pueden tener muchas formas de producirse, pero podemos destacar por su relevancia para fomentar la creatividad las siguientes estrategias:
-
-* Co-creación(**Crowdcreation**): Consiste en potenciar la creación colectiva en la comunidad. Un ejemplo de ello es el modelo de *pioneros por pares* formado por voluntarios que autogestionan la comunidad, de carácter altruista y con productos que benefician a todos (de código/conocimiento abierto). Este puede ser el caso de la Wikipedia. A menudo se usa crowdsourcing como sinónimo de co-creación.
-
-* Financiación colectiva (**Crowdfunding**): Invertir con pequeñas cantidades de dinero para lanzar un producto o idea, y se ofrece alguna recompensa a cambio. Este tipo de colaboración permite sacar adelante muchos proyectos creativos que de otra forma difícilmente podrían sacar adelante. Existen varias plataformas que ayudan para lograr esta finalidad como *Goteo* (https://www.goteo.org/), Verkami (https://www.verkami.com/) o KickStarter (https://www.kickstarter.com/)
+Crowdwisdom (Sabiduría) es una forma de comunidad que recopilar conocimientos de muchas personas para generar información valiosa (ej. Wikipedia).
 
 
 
-* Crowdwisdom (Sabiduría): Recopilar conocimientos de muchas personas para generar información valiosa (ej. Wikipedia).
+### Crowdvoting
 
 * Crowdvoting (Votación): Utilizar el juicio de la multitud para filtrar o calificar contenido (ej. las reseñas de Amazon o los votos en Reddit).
 
@@ -96,24 +110,6 @@ https://www.youtube.com/user/lifeinaday
 
 
 
-
-## Crowdfunding
-
-**Crowdfunding** (micro-mecenazgo) es una “Cooperación colectiva, llevada a cabo por personas que realizan una red para conseguir dinero u otros recursos, se suele utilizar Internet para financiar esfuerzos e iniciativas de otras personas u organizaciones”. Fuente: [Wikipedia](https://es.wikipedia.org/wiki/Micromecenazgo)
-
-Formas:
-
-* INVERSION - (Equity crowdfunding) Los inversores invierten grandes cantidades (rondando los 1.000€) y para tener participaciones del mismo (en base a futuros beneficios)
-* RECOMPENSA - (Rewards-based crowdfunding ) Los inversores invierten cantidades relativamente pequeñas (1-50€) y reciben un producto o servicio (que puede ser personalizado)
-* PRESTAMOS - (Debt crowdfunding) Los inversores prestan cantidades (rondando los 1.000€) y reciben intereses por el préstamo.
-* DONATIVOS - (Donation-based crowdfunding) Las personas donan al proyecto sin ningún tipo de recompensa. Se usa para proyecto sin fines de lucro, ONGs.
-
-Casos: 
-
-* Goteo - https://www.goteo.org
-* KickStarter - https://www.kickstarter.com/projects/
-
-
 * **Software de código abierto** (open source software, 1998)  
 * **Wikipedia** (Jimmy Wales, 2001)
   * enciclopedia universal 
@@ -147,7 +143,6 @@ Implicaciones sociales y culturales del uso de software libre
 y recursos audiovisuales de código abierto, UOC papers n.º 7, 2008, ISSN 1885-1541  https://www.uoc.edu/uocpapers/7/dt/esp/alberich_roig.html
 
 * TXARO ARRAZOLA-OÑATE (2012) CREACIÓN COLECTIVA. Teorías sobre la noción de autoría, modelos colaborativos de creación e implicaciones para la práctica y la educación del arte contemporáneo, PhD U.Pais Vasco (UPV/EHU) - https://produccioncientifica.ugr.es/documentos/5ecb7f642999521315202567
-
 
 
 
