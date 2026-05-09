@@ -65,7 +65,7 @@ https://www.youtube.com/user/lifeinaday
 ### Wikipedia
 
 La Wikipedia es una enciclopedia digital, libre y políglota, gestionada por la Fundación Wikimedia. 
-Es un caso especial de [[crowdwisdom]]
+Es un caso especial de [crowdwisdom](https://github.com/mgea/ideapolis/wiki/crowdsourcing#crowdwisdom)
 
 Características: 
 * Contenido libre: Toda la información se encuentra bajo licencias libres, lo que permite su libre uso y distribución.
