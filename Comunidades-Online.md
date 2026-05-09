@@ -12,7 +12,19 @@ Según **J. Preece** (2000), una comunidad online se define por la intersección
 * Sistemas informáticos: La infraestructura tecnológica que soporta la interacción.
 
 
-Li y Bernoff (2008) proponen la **metodología POST**, que es muy similar al enfoque de Jenny Preece:
+
+**Pierre Lévy** (1994) argumenta que esas comunidades online están sustentadas sobre una **Inteligencia Colectiva** que consiste en:
+> "Es una inteligencia repartida en todas partes, valorada constantemente, coordinada en tiempo real, que conduce a una movilización efectiva de las competencias."
+
+Está basada en los siguientes pilares: 
+* _Repartida en todas partes_, "nadie lo sabe todo, pero todos saben algo". El conocimiento no reside en una élite o en una base de datos central, sino que está distribuido en cada individuo de la red
+* Implica un _reconocimiento mutuo de las habilidades de los demás_. En una comunidad online se traduce como sistemas de reputación, votos o validación de contenidos.
+* Coordinada en tiempo real a través del "_ciberespacio_" como eje central de distribución del conocimiento efectivo
+* El fin último no es solo "saber más", sino actuar para una "_movilización efectiva de competencias_". Modelo pragmático para organizar  y resolver problemas, crear software (como el código abierto) o gestionar crisis. Es el paso del pensamiento individual a la acción conjunta.
+
+
+
+**Li y Bernoff** (2008) proponen la **metodología POST**, que es muy similar al enfoque de Jenny Preece:
 * P (People - Personas): No empieces por la tecnología. Entiende qué hacen tus usuarios online (¿son creadores, críticos, o solo espectadores?).
 
 * O (Objectives - Objetivos): ¿Qué quieres lograr? (¿Escuchar a la comunidad? ¿Hablar con ella? ¿Apoyarla?).
@@ -22,7 +34,7 @@ Li y Bernoff (2008) proponen la **metodología POST**, que es muy similar al enf
 * T (Technology - Tecnología): Solo al final, eliges la herramienta (¿Elgg, Discord, un Blog?).
 
 
-Manuel Castells, sociólogo en el estudio de la era digital, define la **Sociedad Red** como _la estructura social propia de nuestro tiempo, caracterizada por una organización basada en redes de información potenciadas por las tecnologías de comunicación digital_. Para Castells, no es simplemente que usemos internet, sino que la lógica de la red ha penetrado todas las esferas de la vida: la economía, la cultura, la política y la identidad.
+**Manuel Castells**, sociólogo en el estudio de la era digital, define la **Sociedad Red** como _la estructura social propia de nuestro tiempo, caracterizada por una organización basada en redes de información potenciadas por las tecnologías de comunicación digital_. Para Castells, no es simplemente que usemos internet, sino que la lógica de la red ha penetrado todas las esferas de la vida: la economía, la cultura, la política y la identidad.
 
 
 Ref: 
@@ -62,4 +74,10 @@ La relevancia de las comunidades Online se puede analizar desde estos puntos de 
 * Aprendizaje. Comunidad de compartir conocimiento y aprendizaje de una determinada materia (curricular o sobre hobbies)
 
 
+
+
+Ref: 
+
+- Lévy, P. (1994). L’intelligence collective: Pour une anthropologie du cyberspace. La Découverte.
+- Lévy, P. (2004). Inteligencia colectiva: Por una antropología del ciberespacio (B. J. C. Casado, Trad.). Organización Panamericana de la Salud. (Obra original publicada en 1994).
 
