@@ -20,9 +20,10 @@
      * [[Wikinomia]] (2006) 
      * [[Mundo Groundswell]] (2006)
      * [[Gafanomics]] (2016)
-   * Creación colectiva: [[crowdsourcing]]
- 
-   * [[Comunidades de Aprendizaje]] 
+   * Creación en comunidades online 
+     * [[Crowdsourcing]] (2006) 
+       * Casos de [[creación colectiva]]
+     * [[Comunidades de Aprendizaje]] 
 
 2 **Metodologías creativas**. [[Design Thinking]] 
 
