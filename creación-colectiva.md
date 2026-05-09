@@ -48,6 +48,11 @@ Características:
 
 Comunidad de fans que organizan contenidos de series, películas y juegos en torno a una wiki.  Representan el paso del consumidor pasivo al "prosumidor" apasionado que no solo consume una obra, sino que la expande, la critica y la mantiene viva.
 (https://about.fandom.com/es/about)
+ 
+* Star wars fandom - https://starwars.fandom.com/es/wiki/Portada
+* Gamer fandom - https://gamer.fandom.com/es/wiki/Wiki_Gamer
+
+
 
 ### Github 
 
