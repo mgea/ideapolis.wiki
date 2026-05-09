@@ -74,6 +74,26 @@ Características:
 * Organización sin fines de lucro: Está gestionada por la Fundación Wikimedia y financiada principalmente a través de donaciones, sin publicidad.
 * Multilingüe: Alberga millones de artículos en múltiples idiomas
 
+
+### Open ideas 
+
+
+[LEGO ideas](https://beta.ideas.lego.com/) 
+
+
+### Ciencia Ciudadana 
+
+
+Personas comunes colaboran en investigaciones científicas.
+- Clasificación de imágenes astronómicas
+- Recolección de datos ambientales
+- Investigación médica
+- Observación de especies
+
+
+Casos: 
+* [Zooniverse](https://www.zooniverse.org/) posee proyectos como ** Galaxy Zoo** (Zooniverse) donde los ciudadanos clasifican galaxias por su forma (espirales, elípticas, irregulares).
+
 ### Fandom 
 
 Comunidad de fans que organizan contenidos de series, películas y juegos en torno a una wiki.  Representan el paso del consumidor pasivo al "prosumidor" apasionado que no solo consume una obra, sino que la expande, la critica y la mantiene viva.
