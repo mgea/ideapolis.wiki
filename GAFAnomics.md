@@ -56,10 +56,12 @@ Este concepto fue popularizado por Nick Srnicek en su libro homónimo, y explica
 
 * El Negocio:  **Los Datos** En el capitalismo tradicional (industrial), el valor estaba en las máquinas y las materias primas. En el capitalismo de plataforma, el valor está en la capacidad de extraer, analizar y utilizar datos. La plataforma no "produce" nada en el sentido físico; extrae valor de las interacciones de otros.
 
-* Efectos de Red (Network Effects) Cuanta más gente usa una plataforma, más valiosa es para el siguiente usuario. Esto tiende naturalmente al monopolio. Si todos están en WhatsApp, es difícil que te mudes a otra app, aunque sea mejor.
+* **Efectos de Red** (Network Effects) Cuanta más gente usa una plataforma, más valiosa es para el siguiente usuario. Esto tiende naturalmente al monopolio. Si todos están en WhatsApp, es difícil que te mudes a otra app, aunque sea mejor.
 
-* Creación Colectiva "Extractiva": Las plataformas se benefician del contenido que creamos gratis (videos en YouTube, reseñas en Amazon). Ellos poseen la infraestructura y nosotros el trabajo creativo. 
+* **Creación Colectiva "Extractiva"**: Las plataformas se benefician del contenido que creamos gratis (videos en YouTube, reseñas en Amazon). Ellos poseen la infraestructura y nosotros el trabajo creativo. 
 
+
+<img width="100"  alt="image" src="https://m.media-amazon.com/images/I/31uAfzJWgAL.jpg">
 
 
 Ref: 
