@@ -27,7 +27,10 @@
 
 2 **Metodologías creativas**. [[Design Thinking]] 
 
-3 **Creación colectiva**. Diseño de comunidades 
+3 **Diseño creativo colectivo**. Diseño de comunidades 
+
+  * [[Diseño creativo]]
+  * [[Caso de estudio]] 
 
 4 **Modelos de aprendizaje en Social Media**. Producción y difusión  del conocimiento
   
