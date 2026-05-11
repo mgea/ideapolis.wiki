@@ -36,6 +36,9 @@ $$\text{Porcentaje de Creadores} = \frac{\text{Usuarios Activos que Crean}}{\tex
   * Ban
 
 
+
+## Monetización / Conversión
+
 ![](https://assets.asana.biz/transform/0ebac668-3cd2-4b51-bb60-c0a82f3f10ae/inline-goals-social-media-metrics-1-es-2x?io=transform:fill,width:2560&format=webp)
 
 
