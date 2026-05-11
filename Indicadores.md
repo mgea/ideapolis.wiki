@@ -1,0 +1,43 @@
+Todas las comunidades (al igual que las rrss) necesitan métricas e indicadores para conocer su comportamiento y evolución
+
+
+
+## Crecimiento de usuarios 
+
+
+* DAU → Daily Active Users
+* WAU → Weekly Active Users
+* MAU → Monthly Active Users
+
+Ratio = DAU/MAU
+  * si > 20% aceptable 
+  * si > 40% excelente
+
+
+## Engagement 
+
+* Tiempo medio por sesión
+
+* Interacciones (likes, comentarios, shares, mensajes, follows, guardados) 
+
+* NPS (https://www.ibm.com/es-es/think/topics/net-promoter-score) 
+  > NPS Calculator https://npscalculator.com/en
+
+## Contenido 
+
+ Tasa de Creación de Contenido (Content Creation Rate)
+
+$$\text{Porcentaje de Creadores} = \frac{\text{Usuarios Activos que Crean}}{\text{Total Usuarios Activos}} \times 100$$
+
+## Salud y reglas 
+
+* Respeto normas
+  * Moderación 
+  * Ban
+
+
+![](https://assets.asana.biz/transform/0ebac668-3cd2-4b51-bb60-c0a82f3f10ae/inline-goals-social-media-metrics-1-es-2x?io=transform:fill,width:2560&format=webp)
+
+
+Ref: 
+- Asana (2026) 16 métricas clave para redes sociales https://asana.com/es/resources/social-media-metrics
