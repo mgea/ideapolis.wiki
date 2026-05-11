@@ -46,6 +46,15 @@ Selección de algunos de los casos más destacados de Comunidades online:
 - [ ] elgg https://elgg.org/
   - comunidad: https://lightslategrey-kudu-130139.hostingersite.com/
 
+- [ ] Wordpress (blogs y plugins para comunidad) 
+
+
+### CMS gestión de conocimiento 
+
+
+- [ ] Notion https://www.notion.com/es-es
+
+
 
  
 
