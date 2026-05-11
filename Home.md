@@ -30,7 +30,8 @@
 3 **Diseño creativo colectivo**. Diseño de comunidades 
 
   * [[Diseño creativo]]
-  * [[Casos de estudio]] 
+  * [[Casos de estudio]]
+  * [[Plataformas]] 
 
 4 **Modelos de aprendizaje en Social Media**. Producción y difusión  del conocimiento
   
