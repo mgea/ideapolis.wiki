@@ -32,6 +32,7 @@
   * [[Diseño creativo]]
   * [[Casos de estudio]]
   * [[Plataformas]] 
+  * [[Indicadores]]
 
 4 **Modelos de aprendizaje en Social Media**. Producción y difusión  del conocimiento
   
