@@ -44,3 +44,4 @@ $$\text{Porcentaje de Creadores} = \frac{\text{Usuarios Activos que Crean}}{\tex
 
 Ref: 
 - Asana (2026) 16 métricas clave para redes sociales https://asana.com/es/resources/social-media-metrics
+- https://www.iebschool.com/hub/indicadores-estrategia-digital-redes-sociales/ 
