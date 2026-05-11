@@ -1,6 +1,6 @@
 Plataformas para sostener comunidades online 
 
-### Wikis 
+### Wikis 
 
 - [ ] Miraheze https://miraheze.org/
 - [ ] Mediawiki https://www.mediawiki.org/
