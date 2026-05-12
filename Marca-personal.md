@@ -50,3 +50,8 @@ Las comunidades crecen cuando existe:
 * Engagement - Interacción real (likes, comment)
 * Guardados - Valor educativo
 * Compartidos - Viralidad
+
+
+Info: 
+
+- E. Dans (2014) [Marca personal: ¿y por dónde empiezo?](https://www.enriquedans.com/2014/03/marca-personal-y-por-donde-empiezo.html) 
