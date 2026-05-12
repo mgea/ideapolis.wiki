@@ -2,7 +2,7 @@
 Posibles estrategias en el diseño de la comunidad
 
 
-- Activación de participación según modelo de afecto de Russel 
+## Activación según modelo de afecto de Russel 
 
 ![alt](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTabULRfbY3XPkV2v5Mck-89hKmqwyc82GdGg&s)
 
