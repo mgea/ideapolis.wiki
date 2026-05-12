@@ -31,6 +31,9 @@ $$\text{Porcentaje de Creadores} = \frac{\text{Usuarios Activos que Crean}}{\tex
 
 
 Tasa de participación y creación de contenido en comunidades online se rige frecuentemente por la famosa Regla del 1% (también conocida como la Regla 90-9-1), popularizada por Jakob Nielsen para describir la desigualdad de participación. https://www.nngroup.com/articles/participation-inequality/
+* Lectores (90%): Usuarios que consumen contenido pero no participan. 
+* Contribuyentes (9%): Usuarios que realizan acciones menores (votos, comentarios breves). 
+* Creadores (1%): Usuarios que generan el contenido original.
 
 
 ![alt](https://media.nngroup.com/media/editor/alertbox/community-participation-pyramid.gif)
