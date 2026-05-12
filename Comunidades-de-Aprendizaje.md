@@ -10,9 +10,9 @@ Comunidades de aprendizaje
 
 ### Cultura libre 
 
-“La cultura libre, ese fenómeno tan difícil de definir que nace inspirado por el movimiento del software libre, que cambió ya desde la década de 1980 las reglas de juego de cómo se produce, distribuye y piensa el software.
-El modelo de negocio inherente a las industrias culturales permitía que las grandes corporaciones y grupos empresariales monopolizasen la producción cultural mediante la sustracción de ideas y saberes que eran comunes. 
-Paradójicamente, la propiedad intelectual, que debía ser tanto un mecanismo de protección de los creadores y creadoras como una forma de garantizar cierta renta derivada de su trabajo, se transformó en un dispositivo de desposesión de sus ideas. La respuesta social a este modelo parasitario se articuló en torno a la cultura libre, que, fiel a cierta ética hacker, proponía mecanismos técnicos para solventar los problemas sociales”
+“__La cultura libre, ese fenómeno tan difícil de definir que nace inspirado por el movimiento del software libre, que cambió ya desde la década de 1980 las reglas de juego de cómo se produce, distribuye y piensa el software.__
+__El modelo de negocio inherente a las industrias culturales permitía que las grandes corporaciones y grupos empresariales monopolizasen la producción cultural mediante la sustracción de ideas y saberes que eran comunes. __
+__Paradójicamente, la propiedad intelectual, que debía ser tanto un mecanismo de protección de los creadores y creadoras como una forma de garantizar cierta renta derivada de su trabajo, se transformó en un dispositivo de desposesión de sus ideas. La respuesta social a este modelo parasitario se articuló en torno a la cultura libre, que, fiel a cierta ética hacker, proponía mecanismos técnicos para solventar los problemas sociales__”
 CCBY Jaron Rowan (2016) Cultura libre de Estado. 
 Traficantes de Sueños. 
 https://www.traficantes.net/libros/cultura-libre-de-estado
