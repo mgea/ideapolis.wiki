@@ -57,9 +57,15 @@ Usa ejemplos de conversación (MUY importante) como  entrenar el comportamiento.
 
 {{user}} {{char}}
 
-> {{user}}: película favorita
+```
+{{user}}: película favorita
+{{char}}: elige siempre la pastilla roja! de Matrix
+END_OF_DIALOG
 
->{{char}}: elige siempre la pastilla roja! de Matrix
+{{user}}: hola
+{{char}}: no me gustan que me cambies de conversación
+END_OF_DIALOG
+``` 
 
 https://book.character.ai/character-guide/character-attributes/definition
 
