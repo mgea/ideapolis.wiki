@@ -7,9 +7,7 @@ Definición personaje. Ejemplo: https://character.ai/character/SP0I8maE/fede-cat
 
 
 
-## IDENTIDAD
-
-
+## Identidad
 
 
 Quién es el personaje
@@ -27,7 +25,7 @@ Creación de Personalidad fuerte
 En nuestro caso, el personaje será la **persona** que hemos diseñado como posible usuario de la comunidad. Queremos aprender algo más de su comportamiento, dudas, y objetivos
 
 
-##  DESCRIPCION: 
+##  Descripción corta
 
 
 
@@ -50,7 +48,7 @@ Cómo se describiría a sí mismo el personaje.
 
 Frases para iniciar una conversación. Deben estar pensadas para hablar de lo que le interesa al personaje
 
-## DEFINICION
+## Definición
 
 (avanzadas) 
 
@@ -66,7 +64,7 @@ Usa ejemplos de conversación (MUY importante) como  entrenar el comportamiento.
 https://book.character.ai/character-guide/character-attributes/definition
 
 
-## SUGERENCIAS DE DISEÑO 
+## Sugerencias de diseño
 
 A. **Rasgos de Personalidad**. No solo pongas "es amable". Sé específico sobre su actitud.
 
