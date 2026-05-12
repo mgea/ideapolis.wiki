@@ -35,4 +35,5 @@ Como evitar cuadrante **Baja Activación + Valencia Negativa** (depresivo, baja 
 * Gamificación 
 * Pasos guiados
 
+Ref. Russell, J. A. (1980). A circumplex model of affect. Journal of Personality and Social Psychology, 39(6), 1161–1178. https://pdodds.w3.uvm.edu/research/papers/others/1980/russell1980a.pdf
 
