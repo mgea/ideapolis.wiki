@@ -18,5 +18,5 @@ Plantear retos, propuestas de valor
   * [A Manifesto by Walsh 10 rules for great branding and design] https://wepresent.wetransfer.com/stories/manifesto-and-walsh
 
 
-- 
+- Caso [[Accion Poetica]] en Instagram [@Accion poética](https://www.instagram.com/actionpoetica/)
 
