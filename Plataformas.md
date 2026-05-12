@@ -11,10 +11,15 @@ Plataformas para sostener comunidades online
 ### Redes sociales 
 
 * Horizontales (Generalistas) 
-  > Gran masa de usuarios, perfiles muy diversos, múltiples formatos de contenido (vídeo, texto, foto).
+  > Gran masa de usuarios, perfiles muy diversos, múltiples formatos de contenido (vídeo, texto, foto)
+
+  > Orientados a crear espacio de seguidores bajo modelo de [[Marca personal]] (Influencers)
 
 - [ ] Facebook (grupos) 
 - [ ] Instagram / Tik-Tok 
+   * Caso [@Lady Distopia](https://www.instagram.com/ladydistopia/)
+   * Caso [@Lolalolita](https://www.instagram.com/lolalolita/) 
+
 - [ ] X/Twitter
 
 * Verticales (Especializadas) 
