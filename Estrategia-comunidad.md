@@ -10,15 +10,16 @@ Posibles estrategias en el diseño de la comunidad
 Cuadrante: **Alta Activación + Valencia Positiva** (Entusiasmo, Alegría)
 
 * Objetivo: Generar energía y optimismo.
-* Diseño: Colores vibrantes (amarillos, naranjas), tipografías redondeadas pero dinámicas, microanimaciones rápidas.
+* Diseño: Colores vibrantes (amarillos, naranjas), tipografías dinámicas, microanimaciones rápidas.
 * Ejemplo: El diseño de TikTok o Twitch, que buscan mantenerte "encendido" y estimulado constantemente.
 
 
 Cuadrante: **Baja Activación + Valencia Positiva** (Calma, Serenidad)
 
 * Objetivo: Transmitir confianza, orden y paz.
-* Diseño: Espacios en blanco generosos (minimalismo), colores pasteles o azules suaves, tipografías muy limpias.
-* Ejemplo: Notion o el Editor de CVN de FECYT, donde el usuario necesita foco y tranquilidad para organizar datos complejos sin estresarse
+* Diseño: Espacios en blanco generosos (minimalismo), colores pasteles o azules suaves, tipografías limpia.
+* Ejemplo: Herramientas de Bienestar y Salud Mental, donde el usuario necesita foco y tranquilidad para organizar datos complejos sin estresarse https://www.rutasdebienestar.es/
+* EJemplo: fomentar comprensión (Lectura fácil), evitar elementos distractivos - https://www.plenainclusion.org/
 
 
 
