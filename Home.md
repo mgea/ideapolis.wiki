@@ -28,7 +28,7 @@
 2 **Metodologías creativas**. [[Design Thinking]] 
 
 3 **Diseño creativo colectivo**. Diseño de comunidades 
-
+  * [[Estrategia comunidad]] 
   * [[Casos de estudio]]
   * [[Plataformas]] 
   * [[Indicadores]]
