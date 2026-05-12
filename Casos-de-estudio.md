@@ -9,7 +9,7 @@ Selección de algunos de los casos más destacados de Comunidades online:
 - [ ] Comunidades de interés - Club de lectura https://lectura.club/ 
 - [ ] Comunidades de interés - Fans de Starwars  https://starwars.fandom.com/es/wiki/Portada
 
-## Creativas 
+### Colaboración Creativa
 
 Plantear retos, propuestas de valor 
 
