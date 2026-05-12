@@ -45,6 +45,8 @@ Plataformas para sostener comunidades online
 
 - [ ] Wordpress (blogs y plugins para comunidad) 
   - https://miagenda.in/ (agenda inclusiva, 2025)
+  - Pueblea (fiestas pueblos Málaga) https://pueblea.com/ 
+
 
 
 ### CMS gestión de conocimiento 
