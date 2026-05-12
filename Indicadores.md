@@ -39,7 +39,9 @@ Tasa de participación y creación de contenido en comunidades online se rige fr
 
 * Respeto normas
   * Moderación 
-  * Ban
+  * Ban 
+  * Bot 
+
 
 
 
