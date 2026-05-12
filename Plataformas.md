@@ -44,6 +44,7 @@ Plataformas para sostener comunidades online
   - comunidad: https://lightslategrey-kudu-130139.hostingersite.com/
 
 - [ ] Wordpress (blogs y plugins para comunidad) 
+  - https://miagenda.in/ (agenda inclusiva, 2025)
 
 
 ### CMS gestión de conocimiento 
