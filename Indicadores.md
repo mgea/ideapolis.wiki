@@ -4,6 +4,7 @@ Todas las comunidades (al igual que las rrss) necesitan métricas e indicadores 
 
 ## Crecimiento de usuarios 
 
+Cada vez tiene menos peso la tasa de total usuarios de la comunidad (followers), poca información sobre su actividad
 
 * DAU → Daily Active Users
 * WAU → Weekly Active Users
