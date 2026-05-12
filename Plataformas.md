@@ -10,7 +10,7 @@ Plataformas para sostener comunidades online
 
 ### Redes sociales 
 
-* Horizontales (Generalistas) 
+**Horizontales** (Generalistas) 
   > Gran masa de usuarios, perfiles muy diversos, múltiples formatos de contenido (vídeo, texto, foto)
 
   > Orientados a crear espacio de seguidores bajo modelo de [[Marca personal]] (Influencers)
@@ -22,14 +22,14 @@ Plataformas para sostener comunidades online
 
 - [ ] X/Twitter
 
-* Verticales (Especializadas) 
+**Verticales** (Especializadas) 
 
 - [ ] Minube (Viajes) https://www.minube.com/espana/granada
 - [ ] 500px (Fotografía) https://500px.com/ 
 - [ ] Behance (Diseño) https://www.behance.net/
 
 
-* híbridas (mixtas) 
+**Híbridas** (mixtas) 
 
 - [ ] reddit. Se siguen a comunidades que son subreddits r/nombre
   > r/Gimnasio -> https://www.reddit.com/r/Gimnasio/ 
