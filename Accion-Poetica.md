@@ -15,6 +15,10 @@ El contenido de las pintadas va desde frases plagadas de optimismo, fragmentos d
 
 ![alt](https://accionpoeticacucuta.wordpress.com/wp-content/uploads/2017/12/21752700_1914217095484807_8325754280569547616_o.jpg)
 
+Tiene una alta difusión a través de rrss 
+- Instagram [@Accion poética](https://www.instagram.com/actionpoetica/)
+- x/Twitter https://x.com/_AccionPoetica
+
 Ref: 
 - Las mejores frases de “Acción Poética” y una breve explicación sobre el movimiento (2024) https://culturainquieta.com/estimulante/las-mejores-frases-de-accion-poetica-y-una-breve-explicacion-sobre-el-movimiento/
 - https://www.archiletras.com/pais/accion-poetica-25-anos-llenando-de-poesia-la-calle/
