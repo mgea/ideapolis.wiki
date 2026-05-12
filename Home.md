@@ -38,7 +38,7 @@
 * Diseño del espacio colaborativo: 
 
   * Diseño de Persona usando [[characterAI]]
-  * Identidad del espacio colaborativo [[Moodboard]]
+  * Identidad del espacio colaborativo [[Moodboard]] y [Mixboard](https://labs.google.com/mixboard/welcome)
   * Diseño de Landing Page usando [[Figma Make]]
   * Diseño de la comunidad usando [[Elgg]] [[Notion]]
   * Diseño de manifiesto de la comunidad con algo que decir [Manifiesto](https://wepresent.wetransfer.com/series/a-manifesto-by) 
