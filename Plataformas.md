@@ -2,9 +2,9 @@ Plataformas para sostener comunidades online
 
 ### Wikis 
 
-- [ ] Miraheze https://miraheze.org/
 - [ ] Mediawiki https://www.mediawiki.org/
-- [ ] Wikia/Fandom 
+- [ ] Miraheze https://miraheze.org/
+- [ ] Wikia/Fandom  https://es.fandom.com/wiki/Wikia
 
 
 
