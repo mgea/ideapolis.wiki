@@ -29,6 +29,12 @@ Ratio = DAU/MAU
 
 $$\text{Porcentaje de Creadores} = \frac{\text{Usuarios Activos que Crean}}{\text{Total Usuarios Activos}} \times 100$$
 
+
+Tasa de participación y creación de contenido en comunidades online se rige frecuentemente por la famosa Regla del 1% (también conocida como la Regla 90-9-1), popularizada por Jakob Nielsen para describir la desigualdad de participación. https://www.nngroup.com/articles/participation-inequality/
+
+
+![alt](https://media.nngroup.com/media/editor/alertbox/community-participation-pyramid.gif)
+
 ## Salud y reglas 
 
 * Respeto normas
