@@ -19,7 +19,7 @@ Plataformas para sostener comunidades online
 - [ ] Instagram / Tik-Tok 
    * Caso [@Lady Distopia](https://www.instagram.com/ladydistopia/)
    * Caso [@Lolalolita](https://www.instagram.com/lolalolita/) 
-   * Caso [[Accion Poetica] en Instagram [@Accion poética](https://www.instagram.com/actionpoetica/)
+   * Caso [[Accion Poetica]] en Instagram [@Accion poética](https://www.instagram.com/actionpoetica/)
 
 - [ ] X/Twitter
 
