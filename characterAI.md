@@ -22,7 +22,13 @@ Creación de Personalidad fuerte
 * forma de hablar (usar expresiones características) 
 * actitud hacia el usuario (cómo debe actuar, p.e.  “evita dar dar pistas”)
 
-En nuestro caso, el personaje será la **persona** que hemos diseñado como posible usuario de la comunidad. Queremos aprender algo más de su comportamiento, dudas, y objetivos
+En nuestro caso, el personaje será la **persona** que hemos diseñado como posible usuario de la comunidad. Queremos aprender algo más de su comportamiento, dudas, y objetivos. 
+
+Recuerda incluir: 
+* Bio: Sus motivaciones intrínsecas.
+* Pain Points (Puntos de dolor): Frustraciones específicas con soluciones actuales.
+* Gains (Ganancias): Qué espera lograr realmente.
+* Escenario de uso: Un momento específico de su día donde interactúa con el problema.
 
 
 ##  Descripción corta
