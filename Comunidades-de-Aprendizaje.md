@@ -13,11 +13,15 @@ Comunidades de aprendizaje
 
 Denominado como el **modelo de aprendizaje para la era digital** (Siemens, 2004), por tanto, se puede entender la emergencia de esta nueva tendencia en un contexto social caracterizado por la creación de valor económico a través de redes de inteligencia humana para crear conocimiento 
 
-Connectivism and Connective Knowledge (CCK, Sthephen Downes, 2008 )
+Connectivism and Connective Knowledge (CCK, Sthephen Downes, 2008 ) is the thesis that knowledge is distributed across a network of connections, and therefore that learning consists of the ability to construct and traverse those networks https://archive.org/details/ConnectiveKnowledge/
 
-Open CourseWare (MIT, 1999)
 
-Coursera, EdX (2011)
+Open CourseWare (MIT, 1999) https://ocw.mit.edu/
+
+MOOC (Massive Open Online Courses, 2011) https://mooc.es/
+  * EdX https://www.edx.org/
+  * Coursera https://www.coursera.org/
+  * AbiertaUGR (M. Gea, 2014), https://abierta.ugr.es/  
 
 Características de este contenido de aprendizaje (OER, David Wiley 1998)
 
@@ -32,6 +36,9 @@ ref:
 - https://blog.vicensvives.com/stephen-downes-las-escuelas-que-han-podido-emplear-la-tecnologia-productivamente-se-han-transformado/
 - George Siemens (2004) Conectivismo: Una teoría de aprendizaje para la era digital . Publicación Creative Commons https://ateneu.xtec.cat/wikiform/wikiexport/_media/cursos/tic/s1x1/modul_3/conectivismo.pdf
 - Stephen Downes (2012) Connectivism and Connective Knowledge, Essays on meaning and learning networks https://www.oerknowledgecloud.org/archive/Connective_Knowledge-19May2012.pdf
+- M. Gea (2014) Comunidades Activas de Aprendizaje: hacia la
+Formación Abierta en las Universidades, VAEP-RITA Vol. 2, Núm. 1, Mar. 2014, https://sci2s.ugr.es/sites/default/files/ficherosPublicaciones/2224_VAEP-RITA.2014.V2.N1.A2.pdf
+
 
 
 
