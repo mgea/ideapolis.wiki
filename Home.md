@@ -29,7 +29,6 @@
 
 3 **Diseño creativo colectivo**. Diseño de comunidades 
 
-  * [[Diseño creativo]]
   * [[Casos de estudio]]
   * [[Plataformas]] 
   * [[Indicadores]]
