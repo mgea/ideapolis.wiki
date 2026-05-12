@@ -35,10 +35,19 @@
   * [[Indicadores]]
 
 4 **Modelos de aprendizaje en Social Media**. Producción y difusión  del conocimiento
+
+* Diseño del espacio colaborativo: 
+
+  * Diseño de Persona usando [[characterAI]]
+  * Identidad del espacio colaborativo [[Moodboard]]
+  * Diseño de Landing Page usando [[Figma Make]]
+  * Diseño de la comunidad usando [[Elgg]] [[Notion]]
+  * Publicación del proyecto usando [[Github]]
+
   
 5 **Presentación resultados**. Conclusiones y retos de sostenibilidad. 
 
-
+  * Diseño de presentación usando Vibe Coding 
 
 <br> 
 <br> 
