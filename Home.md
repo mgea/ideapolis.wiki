@@ -43,6 +43,8 @@
   * Diseño de la comunidad usando [[Elgg]] [[Notion]]
   * Diseño de manifiesto de la comunidad con algo que decir [Manifiesto](https://wepresent.wetransfer.com/series/a-manifesto-by) 
   * Publicación del proyecto usando [[Github]]
+     * Hacer fork de plantilla https://github.com/mgea/ideapolis_template
+
 
   
 5 **Presentación resultados**. Conclusiones y retos de sostenibilidad. 
